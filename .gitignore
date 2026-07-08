@@ -1,0 +1,94 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Conda
+.conda/
+conda-meta/
+.anaconda_backup/
+.anaconda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Python Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+.env.*
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# SQLite Database
+*.db
+*.sqlite3
+
+# =========================
+# Project Specific
+# =========================
+
+# Ignore Anaconda Projects
+anaconda_projects/
+
+# # Ignore screenshots (optional)
+# screenshots/
+
+# Ignore large datasets (Uncomment if needed)
+# content/
+# *.csv
+# *.xlsx
+# *.json
+# *.parquet
+# *.zip
+
+# Ignore model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.onnx
+
+# Ignore API Keys
+config.py
+secret.py
+credentials.json
